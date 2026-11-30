@@ -13,19 +13,15 @@
     <a href="#connect">Connect</a>
   </p>
 
-  <a href="https://github.com/Sanjeev864">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=14B8A6&center=true&vCenter=true&width=640&lines=AI+%26+Machine+Learning+Systems;Distributed+Backend+%26+Network+Tooling;Multi-Agent+Developer+Intelligence;Full-Stack+Product+Architecture" alt="Typing SVG" />
-  </a>
-
   <p>
     <a href="https://github.com/Sanjeev864">
-      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-000000?style=for-the-badge&logo=github&logoColor=14B8A6" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-292725?style=flat-square&logo=github&logoColor=F3F0E9" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/sanjeevnagendra24">
-      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-000000?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-292725?style=flat-square&logo=linkedin&logoColor=E8E1D5" alt="LinkedIn" />
     </a>
     <a href="https://github.com/Sanjeev864?tab=repositories">
-      <img src="https://img.shields.io/badge/RVCE-Computer_Science_%26_Engineering-000000?style=for-the-badge&logo=academia&logoColor=F5F0E6" alt="RVCE CSE" />
+      <img src="https://img.shields.io/badge/RVCE-Computer_Science_%26_Engineering-39332E?style=flat-square&logoColor=F3F0E9" alt="RVCE CSE" />
     </a>
   </p>
 </div>
@@ -57,43 +53,63 @@ sanjeev864 — CS Engineering @ RVCE
 
 ## Technical Arsenal
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <strong>Languages</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=py,go,ts,js,cpp,c&theme=dark" alt="Python, Go, TypeScript, JavaScript, C++, C" />
-      </td>
-      <td align="center" width="33%">
-        <strong>Frontend</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind,vite&theme=dark" alt="React, Next.js, Svelte, Tailwind CSS, Vite" />
-      </td>
-      <td align="center" width="33%">
-        <strong>Backend</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" alt="FastAPI, Node.js, Express" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <strong>Databases &amp; ORM</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,prisma&theme=dark" alt="PostgreSQL, SQLite, Redis, Prisma" />
-      </td>
-      <td align="center" width="33%">
-        <strong>DevOps &amp; Tooling</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,prometheus,postman&theme=dark" alt="Docker, Kubernetes, Git, GitHub, Prometheus, Postman" />
-      </td>
-      <td align="center" width="33%">
-        <strong>AI &amp; Machine Learning</strong><br /><br />
-        <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch, Scikit-learn" /><br /><br />
-        <img src="https://img.shields.io/badge/XGBoost-000000?style=flat-square&logoColor=14B8A6" alt="XGBoost" />
-        <img src="https://img.shields.io/badge/NLP-000000?style=flat-square&logoColor=F5F0E6" alt="NLP" />
-        <img src="https://img.shields.io/badge/Deep_Learning-000000?style=flat-square&logoColor=14B8A6" alt="Deep Learning" />
-        <img src="https://img.shields.io/badge/YOLO-000000?style=flat-square&logoColor=F5F0E6" alt="YOLO" />
-        <img src="https://img.shields.io/badge/NetworkX-000000?style=flat-square&logoColor=14B8A6" alt="NetworkX" />
-      </td>
-    </tr>
-  </table>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br /><br />
+      <img src="https://img.shields.io/badge/Python-292725?style=flat-square&logo=python&logoColor=E8E1D5" alt="Python" />
+      <img src="https://img.shields.io/badge/Go-292725?style=flat-square&logo=go&logoColor=E8E1D5" alt="Go" />
+      <img src="https://img.shields.io/badge/TypeScript-292725?style=flat-square&logo=typescript&logoColor=E8E1D5" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-292725?style=flat-square&logo=javascript&logoColor=E8E1D5" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/C%2B%2B-292725?style=flat-square&logo=cplusplus&logoColor=E8E1D5" alt="C++" />
+      <img src="https://img.shields.io/badge/C-292725?style=flat-square&logo=c&logoColor=E8E1D5" alt="C" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Frontend</strong><br /><br />
+      <img src="https://img.shields.io/badge/React-292725?style=flat-square&logo=react&logoColor=E8E1D5" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-292725?style=flat-square&logo=nextdotjs&logoColor=E8E1D5" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Svelte-292725?style=flat-square&logo=svelte&logoColor=E8E1D5" alt="Svelte" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-292725?style=flat-square&logo=tailwindcss&logoColor=E8E1D5" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vite-292725?style=flat-square&logo=vite&logoColor=E8E1D5" alt="Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend</strong><br /><br />
+      <img src="https://img.shields.io/badge/FastAPI-292725?style=flat-square&logo=fastapi&logoColor=E8E1D5" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Node.js-292725?style=flat-square&logo=nodedotjs&logoColor=E8E1D5" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-292725?style=flat-square&logo=express&logoColor=E8E1D5" alt="Express" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Databases &amp; ORM</strong><br /><br />
+      <img src="https://img.shields.io/badge/PostgreSQL-292725?style=flat-square&logo=postgresql&logoColor=E8E1D5" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-292725?style=flat-square&logo=sqlite&logoColor=E8E1D5" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Redis-292725?style=flat-square&logo=redis&logoColor=E8E1D5" alt="Redis" />
+      <img src="https://img.shields.io/badge/Prisma-292725?style=flat-square&logo=prisma&logoColor=E8E1D5" alt="Prisma" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI &amp; Machine Learning</strong><br /><br />
+      <img src="https://img.shields.io/badge/PyTorch-292725?style=flat-square&logo=pytorch&logoColor=E8E1D5" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/Scikit--learn-292725?style=flat-square&logo=scikitlearn&logoColor=E8E1D5" alt="Scikit-learn" />
+      <img src="https://img.shields.io/badge/XGBoost-292725?style=flat-square" alt="XGBoost" />
+      <img src="https://img.shields.io/badge/NLP-292725?style=flat-square" alt="NLP" />
+      <img src="https://img.shields.io/badge/Deep_Learning-292725?style=flat-square" alt="Deep Learning" />
+      <img src="https://img.shields.io/badge/YOLO-292725?style=flat-square" alt="YOLO" />
+      <img src="https://img.shields.io/badge/NetworkX-292725?style=flat-square" alt="NetworkX" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>DevOps &amp; Tooling</strong><br /><br />
+      <img src="https://img.shields.io/badge/Docker-292725?style=flat-square&logo=docker&logoColor=E8E1D5" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-292725?style=flat-square&logo=kubernetes&logoColor=E8E1D5" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Git-292725?style=flat-square&logo=git&logoColor=E8E1D5" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-292725?style=flat-square&logo=github&logoColor=E8E1D5" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Prometheus-292725?style=flat-square&logo=prometheus&logoColor=E8E1D5" alt="Prometheus" />
+      <img src="https://img.shields.io/badge/Postman-292725?style=flat-square&logo=postman&logoColor=E8E1D5" alt="Postman" />
+    </td>
+  </tr>
+</table>
 
 <img src="./assets/section-divider.svg" alt="" width="100%" />
 
@@ -201,16 +217,16 @@ sanjeev864 — CS Engineering @ RVCE
 
 <div align="center">
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=Sanjeev864&show_icons=true&hide_border=true&bg_color=000000&title_color=14B8A6&text_color=F5F0E6&icon_color=14B8A6&ring_color=14B8A6" alt="Sanjeev864 GitHub Stats" height="175" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeev864&layout=compact&hide_border=true&bg_color=000000&title_color=14B8A6&text_color=F5F0E6&langs_count=8" alt="Top Languages" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Sanjeev864&show_icons=true&bg_color=292725&title_color=F3F0E9&text_color=E8E1D5&icon_color=C47A45&ring_color=B7664B&border_color=39332E" alt="Sanjeev864 GitHub Stats" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeev864&layout=compact&bg_color=292725&title_color=F3F0E9&text_color=E8E1D5&border_color=39332E&langs_count=8" alt="Top Languages" height="175" />
   </p>
 
   <p>
-    <img src="https://streak-stats.demolab.com?user=Sanjeev864&hide_border=true&background=000000&ring=14B8A6&fire=F5F0E6&currStreakLabel=14B8A6&sideLabels=F5F0E6&currStreakNum=F5F0E6&sideNums=D6CFC2&dates=D6CFC2" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Sanjeev864&background=292725&border=39332E&ring=B7664B&fire=C47A45&currStreakLabel=F3F0E9&sideLabels=E8E1D5&currStreakNum=F3F0E9&sideNums=B8B0A4&dates=89837A" alt="GitHub Streak" />
   </p>
 
   <p>
-    <img src="https://ghchart.rshah.org/14B8A6/Sanjeev864" alt="Sanjeev864 Contribution Heatmap" width="92%" />
+    <img src="https://ghchart.rshah.org/B7664B/Sanjeev864" alt="Sanjeev864 Contribution Heatmap" width="92%" />
   </p>
 
   <sub><i>If any external analytics card is temporarily rate-limited, view live activity directly on <a href="https://github.com/Sanjeev864">github.com/Sanjeev864</a>.</i></sub>
@@ -234,13 +250,13 @@ sanjeev864 — CS Engineering @ RVCE
 <div align="center">
   <p>
     <a href="https://github.com/Sanjeev864">
-      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-000000?style=for-the-badge&logo=github&logoColor=14B8A6" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-292725?style=flat-square&logo=github&logoColor=F3F0E9" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/sanjeevnagendra24">
-      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-000000?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-292725?style=flat-square&logo=linkedin&logoColor=E8E1D5" alt="LinkedIn" />
     </a>
     <a href="https://tendershield.onrender.com/">
-      <img src="https://img.shields.io/badge/Featured_Deployment-TenderShield-000000?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6" alt="TenderShield Deployment" />
+      <img src="https://img.shields.io/badge/Featured_Deployment-TenderShield-39332E?style=flat-square&logo=googlechrome&logoColor=AA8958" alt="TenderShield Deployment" />
     </a>
   </p>
 

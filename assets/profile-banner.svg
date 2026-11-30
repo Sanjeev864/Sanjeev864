@@ -1,111 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
-  <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#000000"/>
-      <stop offset="55%" stop-color="#0A0A0A"/>
-      <stop offset="100%" stop-color="#000000"/>
-    </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="4" fill="#292725" stroke="#39332E" stroke-width="1"/>
 
-    <radialGradient id="glow-teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 110) rotate(25) scale(420 220)">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
-    </radialGradient>
+  <!-- Subtle top terracotta rule -->
+  <rect x="0" y="0" width="1200" height="3" fill="#B7664B"/>
 
-    <radialGradient id="glow-cream" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) rotate(-15) scale(380 200)">
-      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#F5F0E6" stop-opacity="0"/>
-    </radialGradient>
+  <!-- Left Editorial Identity Block -->
+  <rect x="64" y="54" width="3" height="18" fill="#B7664B"/>
+  <text x="78" y="68" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.8">SANJEEV864  /  RVCE · COMPUTER SCIENCE &amp; ENGINEERING</text>
 
-    <linearGradient id="accent-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#14B8A6" stop-opacity="0.85"/>
-      <stop offset="70%" stop-color="#F5F0E6" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
-    </linearGradient>
+  <text x="64" y="132" fill="#F3F0E9" font-family="'IBM Plex Sans', 'Inter', 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Sanjeev N</text>
 
-    <linearGradient id="name-grad" x1="80" y1="120" x2="540" y2="180" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F5F0E6"/>
-      <stop offset="65%" stop-color="#F5F0E6"/>
-      <stop offset="100%" stop-color="#14B8A6"/>
-    </linearGradient>
+  <text x="64" y="172" fill="#E8E1D5" font-family="'IBM Plex Sans', 'Inter', 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="400">
+    Building intelligent systems. Engineering scalable solutions.
+  </text>
 
-    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F1F1F" stroke-width="0.75" stroke-opacity="0.7"/>
-    </pattern>
+  <!-- Understated Discipline Labels -->
+  <line x1="64" y1="202" x2="540" y2="202" stroke="#39332E" stroke-width="1"/>
+  <text x="64" y="228" fill="#AA8958" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" font-weight="500">AI / ML &amp; NLP</text>
+  <text x="182" y="228" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">·</text>
+  <text x="200" y="228" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" font-weight="500">Systems &amp; Go</text>
+  <text x="312" y="228" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">·</text>
+  <text x="330" y="228" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" font-weight="500">Full-Stack Engineering</text>
 
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="1198" height="318" rx="16"/>
-    </clipPath>
-  </defs>
+  <!-- Restrained Architectural Layer Schematic (Right Side) -->
+  <g transform="translate(760, 56)">
+    <rect x="0" y="0" width="376" height="168" rx="3" fill="#23211F" stroke="#39332E" stroke-width="1"/>
+    <text x="20" y="26" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5" letter-spacing="0.6">SYSTEMS ARCHITECTURE</text>
 
-  <g clip-path="url(#card-clip)">
-    <rect width="1200" height="320" fill="url(#bg-grad)"/>
-    <rect width="1200" height="320" fill="url(#tech-grid)"/>
-    <rect width="1200" height="320" fill="url(#glow-teal)"/>
-    <rect width="1200" height="320" fill="url(#glow-cream)"/>
+    <!-- Layer 1 -->
+    <rect x="20" y="42" width="336" height="30" rx="2" fill="#292725" stroke="#39332E" stroke-width="1"/>
+    <rect x="20" y="42" width="3" height="30" fill="#B7664B"/>
+    <text x="34" y="61" fill="#F3F0E9" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11.5">01  Interface &amp; Visualization</text>
+    <text x="342" y="61" text-anchor="end" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">React / Svelte</text>
 
-    <!-- Abstract Geometric & Circuit Topology (Right Side) -->
-    <g opacity="0.85">
-      <circle cx="960" cy="160" r="108" stroke="#262626" stroke-width="1.2" stroke-dasharray="4 6"/>
-      <circle cx="960" cy="160" r="74" stroke="#14B8A6" stroke-opacity="0.32" stroke-width="1.2"/>
-      <circle cx="960" cy="160" r="40" stroke="#F5F0E6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Layer 2 -->
+    <rect x="20" y="82" width="336" height="30" rx="2" fill="#292725" stroke="#39332E" stroke-width="1"/>
+    <rect x="20" y="82" width="3" height="30" fill="#C47A45"/>
+    <text x="34" y="101" fill="#F3F0E9" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11.5">02  Services &amp; Inference</text>
+    <text x="342" y="101" text-anchor="end" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Go / FastAPI</text>
 
-      <path d="M 740 90 H 830 L 865 125 H 920" stroke="#14B8A6" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M 760 235 H 845 L 885 195 H 925" stroke="#F5F0E6" stroke-opacity="0.3" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M 1000 125 H 1065 L 1095 95 H 1145" stroke="#14B8A6" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M 1000 195 H 1070 L 1105 230 H 1150" stroke="#F5F0E6" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round"/>
-
-      <path d="M 740 90 H 830 L 865 125 H 920" stroke="#14B8A6" stroke-width="1.8" stroke-dasharray="18 180" stroke-linecap="round">
-        <animate attributeName="stroke-dashoffset" from="198" to="0" dur="3.6s" repeatCount="indefinite"/>
-      </path>
-      <path d="M 760 235 H 845 L 885 195 H 925" stroke="#F5F0E6" stroke-width="1.8" stroke-dasharray="18 180" stroke-linecap="round">
-        <animate attributeName="stroke-dashoffset" from="0" to="198" dur="4.2s" repeatCount="indefinite"/>
-      </path>
-
-      <circle cx="740" cy="90" r="3.5" fill="#14B8A6"/>
-      <circle cx="760" cy="235" r="3.5" fill="#F5F0E6"/>
-      <circle cx="1145" cy="95" r="3" fill="#14B8A6" fill-opacity="0.75"/>
-      <circle cx="1150" cy="230" r="3" fill="#F5F0E6" fill-opacity="0.7"/>
-
-      <polygon points="960,136 981,148 981,172 960,184 939,172 939,148" fill="#0A0A0A" stroke="#14B8A6" stroke-width="1.5"/>
-      <circle cx="960" cy="160" r="6" fill="#14B8A6">
-        <animate attributeName="r" values="5;7.5;5" dur="2.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="1;0.55;1" dur="2.8s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-
-    <!-- Terminal Pill -->
-    <g transform="translate(72, 62)">
-      <rect width="268" height="30" rx="15" fill="#0D0D0D" stroke="#262626" stroke-width="1"/>
-      <circle cx="18" cy="15" r="4" fill="#14B8A6">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="32" y="19" fill="#D6CFC2" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" letter-spacing="0.4">~/sanjeev864  •  RVCE CSE</text>
-    </g>
-
-    <!-- Developer Identity -->
-    <text x="72" y="156" fill="url(#name-grad)" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">Sanjeev N</text>
-
-    <!-- Tagline -->
-    <text x="72" y="198" fill="#D6CFC2" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="500" letter-spacing="0.1">
-      Building intelligent systems. Engineering scalable solutions.
-    </text>
-
-    <!-- Discipline Tags -->
-    <g transform="translate(72, 228)">
-      <rect x="0" y="0" width="112" height="28" rx="6" fill="#0D0D0D" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="56" y="18" text-anchor="middle" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">AI / ML &amp; NLP</text>
-
-      <rect x="124" y="0" width="136" height="28" rx="6" fill="#0D0D0D" stroke="#F5F0E6" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="192" y="18" text-anchor="middle" fill="#F5F0E6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">SYSTEMS &amp; GO</text>
-
-      <rect x="272" y="0" width="152" height="28" rx="6" fill="#0D0D0D" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="348" y="18" text-anchor="middle" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">FULL-STACK DEV</text>
-    </g>
-
-    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)"/>
-    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line)"/>
+    <!-- Layer 3 -->
+    <rect x="20" y="122" width="336" height="30" rx="2" fill="#292725" stroke="#39332E" stroke-width="1"/>
+    <rect x="20" y="122" width="3" height="30" fill="#AA8958"/>
+    <text x="34" y="141" fill="#F3F0E9" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11.5">03  Storage &amp; Evidence</text>
+    <text x="342" y="141" text-anchor="end" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Postgres / Ledger</text>
   </g>
-
-  <rect x="1" y="1" width="1198" height="318" rx="16" stroke="#262626" stroke-width="1.5"/>
 </svg>

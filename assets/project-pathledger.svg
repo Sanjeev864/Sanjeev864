@@ -1,60 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" fill="none">
-  <defs>
-    <linearGradient id="pl-bg" x1="0" y1="0" x2="800" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#000000"/>
-      <stop offset="100%" stop-color="#0A0A0A"/>
-    </linearGradient>
-    <pattern id="pl-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1F1F1F" stroke-width="0.6" stroke-opacity="0.6"/>
-    </pattern>
-  </defs>
-  <rect x="1" y="1" width="798" height="188" rx="12" fill="url(#pl-bg)" stroke="#262626" stroke-width="1.2"/>
-  <rect x="1" y="1" width="798" height="188" rx="12" fill="url(#pl-grid)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 176" width="800" height="176" fill="none">
+  <rect x="0.5" y="0.5" width="799" height="175" rx="4" fill="#292725" stroke="#39332E" stroke-width="1"/>
 
-  <text x="24" y="30" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">ARCHITECTURE // PATHLEDGER</text>
-  <rect x="614" y="14" width="162" height="22" rx="11" fill="#0D0D0D" stroke="#F5F0E6" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="695" y="29" text-anchor="middle" fill="#F5F0E6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">FAULT-INJECTION LAB</text>
+  <text x="24" y="28" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.5">ARCHITECTURE  //  PATHLEDGER</text>
+  <text x="776" y="28" text-anchor="end" fill="#AA8958" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">FAULT-INJECTION LAB</text>
+  <line x1="24" y1="38" x2="776" y2="38" stroke="#39332E" stroke-width="1"/>
 
   <!-- Node 1 -->
-  <rect x="24" y="56" width="174" height="104" rx="10" fill="#0D0D0D" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.3"/>
-  <text x="111" y="84" text-anchor="middle" fill="#14B8A6" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Branch Agent (Go)</text>
-  <text x="111" y="106" text-anchor="middle" fill="#F5F0E6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">ICMP • DNS • TCP/TLS</text>
-  <text x="111" y="124" text-anchor="middle" fill="#F5F0E6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Paris Traceroute</text>
-  <rect x="66" y="138" width="90" height="4" rx="2" fill="#14B8A6"/>
+  <rect x="24" y="54" width="174" height="96" rx="3" fill="#23211F" stroke="#B7664B" stroke-width="1"/>
+  <rect x="24" y="54" width="174" height="3" fill="#B7664B"/>
+  <text x="111" y="84" text-anchor="middle" fill="#F3F0E9" font-family="'IBM Plex Sans', 'Inter', sans-serif" font-size="13" font-weight="600">Branch Agent (Go)</text>
+  <text x="111" y="106" text-anchor="middle" fill="#E8E1D5" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">ICMP · DNS · TCP/TLS</text>
+  <text x="111" y="124" text-anchor="middle" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Paris Traceroute</text>
 
-  <path d="M 198 108 H 242" stroke="#14B8A6" stroke-width="1.8" stroke-dasharray="4 4">
-    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
-  </path>
-  <polygon points="242,104 250,108 242,112" fill="#14B8A6"/>
+  <line x1="198" y1="102" x2="238" y2="102" stroke="#B7664B" stroke-width="1.2"/>
+  <polygon points="238,98 246,102 238,106" fill="#B7664B"/>
 
   <!-- Node 2 -->
-  <rect x="252" y="56" width="184" height="104" rx="10" fill="#0D0D0D" stroke="#F5F0E6" stroke-opacity="0.45" stroke-width="1.4"/>
-  <text x="344" y="84" text-anchor="middle" fill="#F5F0E6" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Central Controller</text>
-  <text x="344" y="106" text-anchor="middle" fill="#D6CFC2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Verdict Classification</text>
-  <text x="344" y="124" text-anchor="middle" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">local | isp | dns | app</text>
-  <rect x="294" y="138" width="100" height="4" rx="2" fill="#F5F0E6"/>
+  <rect x="248" y="54" width="188" height="96" rx="3" fill="#23211F" stroke="#C47A45" stroke-width="1"/>
+  <rect x="248" y="54" width="188" height="3" fill="#C47A45"/>
+  <text x="342" y="84" text-anchor="middle" fill="#F3F0E9" font-family="'IBM Plex Sans', 'Inter', sans-serif" font-size="13" font-weight="600">Central Controller</text>
+  <text x="342" y="106" text-anchor="middle" fill="#E8E1D5" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Verdict Classification</text>
+  <text x="342" y="124" text-anchor="middle" fill="#AA8958" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10">local | isp | dns | app</text>
 
-  <path d="M 436 108 H 478" stroke="#F5F0E6" stroke-width="1.8" stroke-dasharray="4 4">
-    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
-  </path>
-  <polygon points="478,104 486,108 478,112" fill="#F5F0E6"/>
+  <line x1="436" y1="102" x2="476" y2="102" stroke="#89837A" stroke-width="1.2"/>
+  <polygon points="476,98 484,102 476,106" fill="#89837A"/>
 
   <!-- Node 3 -->
-  <rect x="488" y="56" width="136" height="104" rx="10" fill="#0D0D0D" stroke="#262626" stroke-width="1.2"/>
-  <text x="556" y="84" text-anchor="middle" fill="#F5F0E6" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Time-Series</text>
-  <text x="556" y="106" text-anchor="middle" fill="#D6CFC2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">PostgreSQL / pgx</text>
-  <text x="556" y="124" text-anchor="middle" fill="#D6CFC2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Prometheus</text>
-  <rect x="516" y="138" width="80" height="4" rx="2" fill="#14B8A6" fill-opacity="0.5"/>
+  <rect x="486" y="54" width="138" height="96" rx="3" fill="#23211F" stroke="#39332E" stroke-width="1"/>
+  <rect x="486" y="54" width="138" height="3" fill="#AA8958"/>
+  <text x="555" y="84" text-anchor="middle" fill="#F3F0E9" font-family="'IBM Plex Sans', 'Inter', sans-serif" font-size="13" font-weight="600">Time-Series</text>
+  <text x="555" y="106" text-anchor="middle" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">PostgreSQL / pgx</text>
+  <text x="555" y="124" text-anchor="middle" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Prometheus</text>
 
-  <path d="M 624 108 H 652" stroke="#14B8A6" stroke-width="1.8" stroke-dasharray="4 4">
-    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
-  </path>
-  <polygon points="652,104 660,108 652,112" fill="#14B8A6"/>
+  <line x1="624" y1="102" x2="652" y2="102" stroke="#89837A" stroke-width="1.2"/>
+  <polygon points="652,98 660,102 652,106" fill="#89837A"/>
 
   <!-- Node 4 -->
-  <rect x="662" y="56" width="114" height="104" rx="10" fill="#0D0D0D" stroke="#262626" stroke-width="1.2"/>
-  <text x="719" y="84" text-anchor="middle" fill="#F5F0E6" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Svelte UI</text>
-  <text x="719" y="106" text-anchor="middle" fill="#D6CFC2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">SLA Reports</text>
-  <text x="719" y="124" text-anchor="middle" fill="#D6CFC2" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Alerts &amp; MSP</text>
-  <rect x="684" y="138" width="70" height="4" rx="2" fill="#F5F0E6" fill-opacity="0.5"/>
+  <rect x="662" y="54" width="114" height="96" rx="3" fill="#23211F" stroke="#39332E" stroke-width="1"/>
+  <rect x="662" y="54" width="114" height="3" fill="#89837A"/>
+  <text x="719" y="84" text-anchor="middle" fill="#F3F0E9" font-family="'IBM Plex Sans', 'Inter', sans-serif" font-size="13" font-weight="600">Svelte UI</text>
+  <text x="719" y="106" text-anchor="middle" fill="#B8B0A4" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">SLA Reports</text>
+  <text x="719" y="124" text-anchor="middle" fill="#89837A" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">Alerts &amp; MSP</text>
 </svg>
