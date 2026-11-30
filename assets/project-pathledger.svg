@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" fill="none">
+  <defs>
+    <linearGradient id="pl-bg" x1="0" y1="0" x2="800" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="pl-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="798" height="188" rx="12" fill="url(#pl-bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="798" height="188" rx="12" fill="url(#pl-grid)"/>
+
+  <text x="24" y="30" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">ARCHITECTURE // PATHLEDGER</text>
+  <rect x="614" y="14" width="162" height="22" rx="11" fill="#111827" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="695" y="29" text-anchor="middle" fill="#A78BFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">FAULT-INJECTION LAB</text>
+
+  <!-- Node 1: Agent -->
+  <rect x="24" y="56" width="174" height="104" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.3"/>
+  <text x="111" y="84" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Branch Agent (Go)</text>
+  <text x="111" y="106" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">ICMP • DNS • TCP/TLS</text>
+  <text x="111" y="124" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Paris Traceroute</text>
+  <rect x="66" y="138" width="90" height="4" rx="2" fill="#38BDF8"/>
+
+  <!-- Arrow 1 -->
+  <path d="M 198 108 H 242" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 4">
+    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <polygon points="242,104 250,108 242,112" fill="#38BDF8"/>
+
+  <!-- Node 2: Controller -->
+  <rect x="252" y="56" width="184" height="104" rx="10" fill="#111827" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="344" y="84" text-anchor="middle" fill="#A78BFA" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Central Controller</text>
+  <text x="344" y="106" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Verdict Classification</text>
+  <text x="344" y="124" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">local | isp | dns | app</text>
+  <rect x="294" y="138" width="100" height="4" rx="2" fill="#A78BFA"/>
+
+  <!-- Arrow 2 -->
+  <path d="M 436 108 H 478" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="4 4">
+    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <polygon points="478,104 486,108 478,112" fill="#A78BFA"/>
+
+  <!-- Node 3: Storage -->
+  <rect x="488" y="56" width="136" height="104" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="556" y="84" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Time-Series</text>
+  <text x="556" y="106" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">PostgreSQL / pgx</text>
+  <text x="556" y="124" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Prometheus</text>
+  <rect x="516" y="138" width="80" height="4" rx="2" fill="#38BDF8" fill-opacity="0.5"/>
+
+  <!-- Arrow 3 -->
+  <path d="M 624 108 H 652" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 4">
+    <animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <polygon points="652,104 660,108 652,112" fill="#38BDF8"/>
+
+  <!-- Node 4: Dashboard & Alerts -->
+  <rect x="662" y="56" width="114" height="104" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="719" y="84" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Svelte UI</text>
+  <text x="719" y="106" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">SLA Reports</text>
+  <text x="719" y="124" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5">Alerts &amp; MSP</text>
+  <rect x="684" y="138" width="70" height="4" rx="2" fill="#E2E8F0" fill-opacity="0.5"/>
+</svg>
+
