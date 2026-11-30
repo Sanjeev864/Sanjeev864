@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Sanjeev864 — Building intelligent systems. Engineering scalable solutions." width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Sanjeev N — Building intelligent systems. Engineering scalable solutions." width="100%" />
 
   <br />
 
@@ -14,21 +14,18 @@
   </p>
 
   <a href="https://github.com/Sanjeev864">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+%26+Machine+Learning+Systems;Distributed+Backend+%26+Network+Tooling;Multi-Agent+Developer+Intelligence;Full-Stack+Product+Architecture" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=14B8A6&center=true&vCenter=true&width=640&lines=AI+%26+Machine+Learning+Systems;Distributed+Backend+%26+Network+Tooling;Multi-Agent+Developer+Intelligence;Full-Stack+Product+Architecture" alt="Typing SVG" />
   </a>
 
   <p>
     <a href="https://github.com/Sanjeev864">
-      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-080D18?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-000000?style=for-the-badge&logo=github&logoColor=14B8A6" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/sanjeevnagendra24">
-      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-080D18?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-    </a>
-    <a href="https://tendershield.onrender.com/">
-      <img src="https://img.shields.io/badge/Live_Demo-TenderShield_Nexus-080D18?style=for-the-badge&logo=render&logoColor=A78BFA" alt="TenderShield Live Demo" />
+      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-000000?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn" />
     </a>
     <a href="https://github.com/Sanjeev864?tab=repositories">
-      <img src="https://img.shields.io/badge/RVCE-Computer_Science_%26_Engineering-080D18?style=for-the-badge&logo=academia&logoColor=F8FAFC" alt="RVCE CSE" />
+      <img src="https://img.shields.io/badge/RVCE-Computer_Science_%26_Engineering-000000?style=for-the-badge&logo=academia&logoColor=F5F0E6" alt="RVCE CSE" />
     </a>
   </p>
 </div>
@@ -88,11 +85,11 @@ sanjeev864 — CS Engineering @ RVCE
       <td align="center" width="33%">
         <strong>AI &amp; Machine Learning</strong><br /><br />
         <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch, Scikit-learn" /><br /><br />
-        <img src="https://img.shields.io/badge/XGBoost-111827?style=flat-square&logoColor=38BDF8" alt="XGBoost" />
-        <img src="https://img.shields.io/badge/NLP-111827?style=flat-square&logoColor=A78BFA" alt="NLP" />
-        <img src="https://img.shields.io/badge/Deep_Learning-111827?style=flat-square&logoColor=38BDF8" alt="Deep Learning" />
-        <img src="https://img.shields.io/badge/YOLO-111827?style=flat-square&logoColor=A78BFA" alt="YOLO" />
-        <img src="https://img.shields.io/badge/NetworkX-111827?style=flat-square&logoColor=38BDF8" alt="NetworkX" />
+        <img src="https://img.shields.io/badge/XGBoost-000000?style=flat-square&logoColor=14B8A6" alt="XGBoost" />
+        <img src="https://img.shields.io/badge/NLP-000000?style=flat-square&logoColor=F5F0E6" alt="NLP" />
+        <img src="https://img.shields.io/badge/Deep_Learning-000000?style=flat-square&logoColor=14B8A6" alt="Deep Learning" />
+        <img src="https://img.shields.io/badge/YOLO-000000?style=flat-square&logoColor=F5F0E6" alt="YOLO" />
+        <img src="https://img.shields.io/badge/NetworkX-000000?style=flat-square&logoColor=14B8A6" alt="NetworkX" />
       </td>
     </tr>
   </table>
@@ -204,16 +201,16 @@ sanjeev864 — CS Engineering @ RVCE
 
 <div align="center">
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=Sanjeev864&show_icons=true&hide_border=true&bg_color=080D18&title_color=38BDF8&text_color=F8FAFC&icon_color=A78BFA&ring_color=38BDF8" alt="Sanjeev864 GitHub Stats" height="175" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeev864&layout=compact&hide_border=true&bg_color=080D18&title_color=38BDF8&text_color=F8FAFC&langs_count=8" alt="Top Languages" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Sanjeev864&show_icons=true&hide_border=true&bg_color=000000&title_color=14B8A6&text_color=F5F0E6&icon_color=14B8A6&ring_color=14B8A6" alt="Sanjeev864 GitHub Stats" height="175" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeev864&layout=compact&hide_border=true&bg_color=000000&title_color=14B8A6&text_color=F5F0E6&langs_count=8" alt="Top Languages" height="175" />
   </p>
 
   <p>
-    <img src="https://streak-stats.demolab.com?user=Sanjeev864&hide_border=true&background=080D18&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&sideLabels=F8FAFC&currStreakNum=F8FAFC&sideNums=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Sanjeev864&hide_border=true&background=000000&ring=14B8A6&fire=F5F0E6&currStreakLabel=14B8A6&sideLabels=F5F0E6&currStreakNum=F5F0E6&sideNums=D6CFC2&dates=D6CFC2" alt="GitHub Streak" />
   </p>
 
   <p>
-    <img src="https://ghchart.rshah.org/38BDF8/Sanjeev864" alt="Sanjeev864 Contribution Heatmap" width="92%" />
+    <img src="https://ghchart.rshah.org/14B8A6/Sanjeev864" alt="Sanjeev864 Contribution Heatmap" width="92%" />
   </p>
 
   <sub><i>If any external analytics card is temporarily rate-limited, view live activity directly on <a href="https://github.com/Sanjeev864">github.com/Sanjeev864</a>.</i></sub>
@@ -237,13 +234,13 @@ sanjeev864 — CS Engineering @ RVCE
 <div align="center">
   <p>
     <a href="https://github.com/Sanjeev864">
-      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-111827?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-Sanjeev864-000000?style=for-the-badge&logo=github&logoColor=14B8A6" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/sanjeevnagendra24">
-      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-sanjeevnagendra24-000000?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="LinkedIn" />
     </a>
     <a href="https://tendershield.onrender.com/">
-      <img src="https://img.shields.io/badge/Featured_Deployment-TenderShield-111827?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="TenderShield Deployment" />
+      <img src="https://img.shields.io/badge/Featured_Deployment-TenderShield-000000?style=for-the-badge&logo=googlechrome&logoColor=F5F0E6" alt="TenderShield Deployment" />
     </a>
   </p>
 
